@@ -1,0 +1,10 @@
+{
+  "type": "preload-native",
+  "name": "Java-like Touch",
+  "author": "JavaTouch",
+  "description": "Direct camera touch mode with no added smoothing or inertia.",
+  "version": "0.1.0",
+  "entry": "libjavatouch.so",
+  "icon": "icon.png",
+  "minecraft_versions": []
+}
